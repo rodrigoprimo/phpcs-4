@@ -38,7 +38,7 @@ phpcs --version
 
 ### Alternativa: Clonando o repositório
 ```sh
-git clone https://github.com/squizlabs/PHP_CodeSniffer.git
+git clone https://github.com/PHPCSStandards/PHP_CodeSniffer.git
 cd PHP_CodeSniffer
 composer install
 ```
